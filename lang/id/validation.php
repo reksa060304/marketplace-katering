@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'required_with' => ':attribute wajib diisi jika mengganti password.',
+    'current_password' => 'Password lama salah.',
+    'string' => ':attribute harus berupa teks.',
+    'email' => 'Format :attribute tidak valid.',
+    'unique' => ':attribute sudah terdaftar.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'integer' => ':attribute harus berupa bilangan bulat.',
+    'in' => ':attribute tidak valid.',
+    'image' => ':attribute harus berupa gambar.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'uploaded' => ':attribute gagal diunggah.',
+    'date_format' => 'Format :attribute tidak valid.',
+    'after_or_equal' => ':attribute tidak boleh sebelum hari ini.',
+    'min' => [
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+    ],
+    'max' => [
+        'numeric' => ':attribute maksimal :max.',
+        'string' => ':attribute maksimal :max karakter.',
+        'file' => ':attribute maksimal :max KB.',
+    ],
+    'attributes' => [
+        'role' => 'jenis akun',
+        'name' => 'nama',
+        'company_name' => 'nama perusahaan',
+        'address' => 'alamat',
+        'phone' => 'telepon',
+        'contact' => 'kontak',
+        'description' => 'deskripsi',
+        'food_type' => 'jenis makanan',
+        'price' => 'harga',
+        'photo' => 'foto',
+        'quantity' => 'jumlah porsi',
+        'delivery_date' => 'tanggal kirim',
+    ],
+];
